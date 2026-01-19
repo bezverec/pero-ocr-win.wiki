@@ -1,1 +1,1 @@
-Documentation is available here: [bezverec.github.io/pero-ocr-win/](https://bezverec.github.io/pero-ocr-win/)](https://bezverec.github.io/pero-ocr-win/)
+Documentation is available here: https://bezverec.github.io/pero-ocr-win/
